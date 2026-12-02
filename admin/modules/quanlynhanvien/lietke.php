@@ -7,7 +7,7 @@
     <tr>
       <th class="bang-nhanvien__tieude">Mã nhân viên</th>
       <th class="bang-nhanvien__tieude">Tên nhân viên</th>
-      <th class="bang-nhanvien__tieude">Giới tính</th>
+      <!-- <th class="bang-nhanvien__tieude">Giới tính</th> -->
       <th class="bang-nhanvien__tieude">Địa chỉ</th>
       <th class="bang-nhanvien__tieude">Điện thoại</th>
       <th class="bang-nhanvien__tieude"></th>
@@ -20,7 +20,7 @@
     <tr>
       <td class="bang-nhanvien__noidung"><?php echo $i ?></td>
       <td class="bang-nhanvien__noidung"><?php echo $row['hoten_nhanvien'] ?></td>
-      <td class="bang-nhanvien__noidung"><?php echo $row['gioitinh'] ?></td>
+      <!-- <td class="bang-nhanvien__noidung"><?php echo $row['gioitinh'] ?></td> -->
       <td class="bang-nhanvien__noidung"><?php echo $row['diachi'] ?></td>
       <td class="bang-nhanvien__noidung"><?php echo $row['sodienthoai'] ?></td>
       <td class="bang-nhanvien__noidung">

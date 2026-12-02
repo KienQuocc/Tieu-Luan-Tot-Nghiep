@@ -6,10 +6,10 @@
         <th>Họ tên</th>
         <td><input type="text" name="Hoten" /></td>
       </tr>
-      <tr>
+      <!-- <tr>
         <th>Giới tính</th>
         <td><input type="text" name="Gioitinh" /></td>
-      </tr>
+      </tr> -->
       <tr>
         <th>Địa chỉ</th>
         <td><input type="text" name="Diachi" /></td>

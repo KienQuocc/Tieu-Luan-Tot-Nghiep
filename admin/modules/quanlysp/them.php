@@ -85,9 +85,9 @@ include('../config/config.php');
         <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
         <script>
             function loadSubcategories() {
-                const id_danhmuc = $('#danhmuc').val();
+                const id_danhmuc = $('#danhmuc-them').val(); // Sửa ID từ #danhmuc thành #danhmuc-them
                 if (!id_danhmuc) {
-                    $('#danhmuccon').html('<option value="">Chọn Danh Mục Con</option>');
+                    $('#danhmuccon-them').html('<option value="">Chọn Danh Mục Con</option>'); // Sửa ID thành #danhmuccon-them
                     return;
                 }
                 $.ajax({
@@ -96,7 +96,7 @@ include('../config/config.php');
                     data: { id_danhmuc: id_danhmuc },
                     dataType: 'json',
                     success: function(data) {
-                        const subcategorySelect = $('#danhmuccon');
+                        const subcategorySelect = $('#danhmuccon-them'); // Sửa ID thành #danhmuccon-them
                         subcategorySelect.html('<option value="">Chọn Danh Mục Con</option>');
                         if (data && Array.isArray(data)) {
                             data.forEach(sub => {

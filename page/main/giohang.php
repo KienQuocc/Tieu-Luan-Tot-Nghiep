@@ -3,7 +3,7 @@
 <?php
 if (isset($_SESSION['dangkyk'])) {
     echo 'Xin chào: <span style="color:red;">' . $_SESSION['dangkyk'] . '</span>';
-    echo ' | ID: ' . $_SESSION['id_khach'];
+    echo ' | ID: ' . $_SESSION['dangkyk'];
 }
 ?>
 

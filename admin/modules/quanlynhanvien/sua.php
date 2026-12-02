@@ -11,10 +11,10 @@ $query_sua_nv = mysqli_query($mysqli, $sql_sua_nv);
                     <th>Họ tên</th>
                     <td><input type="text" name="Hoten" value="<?php echo $row['hoten_nhanvien'] ?>" /></td>
                 </tr>
-                <tr>
+                <!-- <tr>
                     <th>Giới tính</th>
                     <td><input type="text" name="Gioitinh" value="<?php echo $row['gioitinh'] ?>" /></td>
-                </tr>
+                </tr> -->
                 <tr>
                     <th>Địa chỉ</th>
                     <td><input type="text" name="Diachi" value="<?php echo $row['diachi'] ?>" /></td>

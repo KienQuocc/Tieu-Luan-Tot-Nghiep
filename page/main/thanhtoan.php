@@ -3,13 +3,13 @@ session_start();
 date_default_timezone_set('Asia/Ho_Chi_Minh');
 include("../../config/config.php");
 
-if (!isset($_SESSION['id_khach']) || !isset($_SESSION['cart']) || count($_SESSION['cart']) == 0) {
+if (!isset($_SESSION['dangkyk']) || !isset($_SESSION['cart']) || count($_SESSION['cart']) == 0) {
     echo "<p style='color:red;'>❌ Bạn chưa đăng nhập hoặc giỏ hàng đang trống.</p>";
     echo "<p><a href='../../index.php?quanly=giohang'>⬅️ Quay lại giỏ hàng</a></p>";
     exit;
 }
 
-$id_khach = $_SESSION['id_khach'];
+$id_khach = $_SESSION['dangkyk'];
 $ma_giohang = 'DH' . time();
 $ngaytao = date('Y-m-d H:i:s');
 $trangthai = 0;
